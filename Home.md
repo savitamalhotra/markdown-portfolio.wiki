@@ -1,8 +1,2 @@
-# MY First page
-
-[Badge Pickup Process](https://github.com/savitamalhotra/markdown-portfolio/wiki/Procedure)
-
-
-# [heading 4](#my-second-page)
-
+# [heading 1](#heading-2)
 
