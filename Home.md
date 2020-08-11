@@ -1,4 +1,4 @@
-# [heading 1](wiki/Procedure/#heading2)
+# [heading 1](wiki/Procedure/heading2)
 fsgfgf
 
 gghsfghs
